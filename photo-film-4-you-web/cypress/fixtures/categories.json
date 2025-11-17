@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "name": "Càmeres",
+    "subcategories": [
+      {
+        "id": "1-1",
+        "name": "Reflex"
+      },
+      {
+        "id": "1-2",
+        "name": "Mirrorless"
+      },
+      {
+        "id": "1-3",
+        "name": "Compactes"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Objectius",
+    "subcategories": [
+      {
+        "id": "2-1",
+        "name": "Gran angular"
+      },
+      {
+        "id": "2-2",
+        "name": "Telefoto"
+      },
+      {
+        "id": "2-3",
+        "name": "Macro"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Il·luminació",
+    "subcategories": [
+      {
+        "id": "3-1",
+        "name": "Flaixos"
+      },
+      {
+        "id": "3-2",
+        "name": "LED"
+      }
+    ]
+  }
+]

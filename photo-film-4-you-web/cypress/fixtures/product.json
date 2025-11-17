@@ -1,0 +1,10 @@
+{
+  "id": "test-product-123",
+  "name": "Canon EOS R5",
+  "description": "Càmera mirrorless professional de 45MP amb capacitat de vídeo 8K",
+  "brand": "Canon",
+  "model": "EOS R5",
+  "categoryId": "1",
+  "subcategoryId": "1-2",
+  "pricePerDay": 85.50
+}

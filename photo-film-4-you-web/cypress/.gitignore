@@ -1,0 +1,7 @@
+# Cypress generated files
+screenshots/
+videos/
+downloads/
+
+# Cache
+.cache/

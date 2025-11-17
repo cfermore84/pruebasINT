@@ -9,7 +9,11 @@
     "preview": "vite preview",
     "test": "vitest",
     "test:ui": "vitest --ui",
-    "test:run": "vitest run"
+    "test:run": "vitest run",
+    "cypress": "cypress open",
+    "cypress:headless": "cypress run",
+    "e2e": "start-server-and-test dev http://localhost:5173 cypress",
+    "e2e:headless": "start-server-and-test dev http://localhost:5173 cypress:headless"
   },
   "dependencies": {
     "axios": "^1.13.2",
@@ -18,11 +22,15 @@
     "vue-router": "^4.6.3"
   },
   "devDependencies": {
+    "@cypress/vite-dev-server": "^7.0.1",
+    "@cypress/vue": "^6.0.2",
     "@types/node": "^24.6.0",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/test-utils": "^2.4.6",
     "@vue/tsconfig": "^0.8.1",
+    "cypress": "^15.6.0",
     "happy-dom": "^20.0.10",
+    "start-server-and-test": "^2.1.2",
     "typescript": "~5.9.3",
     "vite": "^7.1.7",
     "vitest": "^4.0.9",
