@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-orchestrator
+
+services:
+  product:
+    url: http://localhost:18081
